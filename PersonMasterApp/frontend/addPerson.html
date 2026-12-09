@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>Person Information - Add New</title>
+        <link href="resource/css/bootstrap.min.css" rel="stylesheet">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="resource/css/w3.css">
+        <link rel="stylesheet" type="text/css" href="resource/css/myFirstWebPage.css">
+        <link rel="stylesheet" type="text/css" href="resource/css/master.css">    
+        
+    </head>
+    
+    
+    <body  class="w3-light-grey bg-image imgDessert">
+
+            <div class="row"   style="background-color: bisque;">
+                <div class="col-md-1 w3-right-align w3-margin-top w3-margin-top">
+                    <img  src="resource\Img\circle-image-myportpic.png" id="userIdPic" name="userIdPic" style="width:85%;height:40%;" alt="Avatar">
+                    
+                </div>
+                <div class="col-md-2 w3-left-align w3-margin-top w3-margin-top">
+                    <label for="name">My name is : </label><br>
+                    <span><input type = "text" id="name" name = "name" size="10" readonly/> </span>
+                    <span><input type = "text" id="userId" name = "userId" size="10"/> </span>
+                    
+                </div>
+                
+                <div class="col-md-7 ">
+                    <p class="c_cust_header" > Person Creation Management</p>  
+                </div>
+                <div class="col-md-2 w3-right-align ">
+                    <!--<div class="w3-right-align w3-display-bottomright">-->
+                        <img class="w3-text-white  w3-margin-right"
+                                src="resource\Img\star-transparent.gif"
+                                style="width:50%" alt="Avatar">
+                    <!--</div>-->
+                    <div class="w3-display-bottomright w3-margin-right ">
+                        <a class="c_head w3-text-white w3-right-align ">Star Connect</a>
+                    </div>                    
+                </div>
+            </div> 
+        
+        
+  	<form id="personForm"  enctype="multipart/form-data">
+
+            <div class="row"> 
+                <div class="col-sm-offset-.2 col-md-5">                
+                    <!--<input type = "button" class="crud-btn" id="btnEditUser"  value = " Edit     ">-->                                    
+                    <input type = "button" class="crud-btn" id="btnExit"  onClick="backToMainPage(event)" value = " Exit     ">                                    
+                    <input type = "button" class="crud-btn" onClick="deleteData(event)" id="btnDeletePerson" value =  " Delete   " >
+                    <input type = "submit" class="crud-btn" id="btnSavePerson"  onClick="saveData(event)" value = " Save     ">                
+                </div>
+                <div class="col-md-6">                
+                </div>
+
+                    
+            </div>
+                        
+            
+            <div class="row"> 
+
+                <div class="col-md-3">
+                    <p id="result"> </p>
+                        
+                    <p id="result"> </p>
+                        Person ID   : <br>
+                                <input type = "text" id="personId" name = "personId" size="14" required readonly/> 
+                                
+                        <select id="personType" name="personType"  >
+                            <option value="Artist" >Artist</option>
+                            <option value="Business" >Business</option>
+                            <option value="Church" >Church</option>
+                            <option value="Factory" >Factory</option>
+                            <option value="Family" selected>Family</option>
+                            <option value="Gamer" >Gamer</option>
+                            <option value="Gov_Worker" >Gov_Worker</option>
+                            <option value="Housekeeper" >Housekeeper</option>
+                            <option value="Ofc_Worker" >Ofc_Worker</option>
+                            <option value="Politician" >Politician</option>
+                            <option value="Professional" >Professional</option>
+                            <option value="Researcher" >Researcher</option>                           
+                            <option value="Sales" >Sales</option>
+                            <option value="Student" >Student</option>
+                        </select>
+                    <img  id="idpic"
+                        src="http://localhost:3000/resource/Img/star-transparent.gif" 
+                        style="width:100%" alt="Avatar"> 
+
+                    <div>
+                        <center>
+                                                      
+                            <h4>Person ID/Card Membership </h4>
+                            <div >                
+                                <input type = "submit" class="crud-btn" id="btnAddID"  onClick="addMembershipId(event)" value = " Add "   >                
+                                <button type = "button" class="crud-btn" onClick="removeID(event)" id="btnRemoveID"   > Remove </button>                    
+                            </div>
+                        </center>
+
+                        <form class="form-horizontal " style="width=400;height=100"  id="personMemberId" >
+
+                        <div class="row pre-scrollable-memberids" id="outputPersonMemberIDs">
+                            <input type="hidden" id="idMembership" name="idMembership" />
+
+                                <div  class="list-item"  tabindex="0"  style="border:2px solid #c0c0c0;"
+                                                                >      
+                                      <div class="row w3-margin-left">
+                                            Org/Group (*): <br><input   type = "text"  id="orgGroup0" size="15" value = "PhilSys"> 
+                                                               <select id="status0" name="status0"  >
+                                                                    <option value="A" selected>Active</option>
+                                                                    <option value="IN" >Inactive</option>
+                                                                    <option value="L" >Lost</option>
+                                                                    <option value="C" >Cancelled</option>
+                                                                    <option value="T" >Temporary</option>
+                                                                </select>
+                                            Description (*): <br><input   type = "text"  id="texts0" size="15" value = "National Id"> <br>                       
+                                            Member Id (*): <br><input   type = "text"  id="memberId0" size="15" value = ""> <br>                       
+                                            Date Issue (*): <br><input   type = "date"  id="dateIssue0" size="15" value = ""> <br>                       
+                                            Date Expire :  <br><input   type = "date"  id="dateExpire0" size="15" value = ""> <br>                       
+                                    </div>
+                                </div>
+                            <!--<p id="outputPersonMemberIDs"> </p>-->
+                            <div>
+                            
+                            
+                            </div>
+                            
+                    
+                        </div>   
+                       
+                        </form>
+                    
+                    </div>
+
+                   
+                    
+                </div>
+                <div class="col-md-3">
+                    <h4>Person Detail:</h4>
+                        Person Name (*): <br><input type = "text" id="firstName" name = "firstName" placeholder="First" required   /> 
+                          <br><input type = "text" id="middleName" name = "middleName" placeholder="Middle" required   /> 
+                          <br><input type = "text" id="lastName" name = "lastName" placeholder="Last" required   /> 
+                          <br><input type = "text" id="suffixName" name = "suffixName" placeholder="Suffix"   /> <br>
+                        Age:          <br>  <input type = "text" id="age" name = "age"   /> <br>
+                        Gender (*): Civil Status (*):  <br><select id="gender" name="gender" required  >
+                            <option value="" selected></option>
+                            <option value="M" >Male</option>
+                            <option value="F" >Female</option>
+                            
+                            
+                        </select> 
+                            <select id="civilStat" name="civilStat" required  >
+                            <option value="" selected></option>
+                            <option value="S" >Single</option>
+                            <option value="M" >Married</option>                        
+                            <option value="W" >Widowed</option>  
+                            <option value="W" >Deceased</option>
+                            
+                        </select> <br>
+                            Birth Date (DD/MM/YYYY) (*): <br> <input type = "date" id="birthDate" name = "birthDate" required   /> <br>
+                            Place of Birth: <br> <input type = "text" id="placeOfBirth" name = "placeOfBirth"   /><br>
+                            Citizenship: <br> <input type = "text" id="citizenship" name = "citizenship"  value ="Filipino" /> <br>                                                        
+                            Church/Religion: <br> <select id="churchRel" name="churchRel"  >
+                                <option value="Baptist" >Baptist </option>
+                                <option value="Catholic" selected>Catholic</option>
+                                <option value="ChristianFellow">Jesus Is Lord-Christian Fellowship</option>
+                                <option value="INC" >Iglesia Ni Cristo</option>
+                                <option value="IND" >Iglesia Ng Diyos</option>
+                                <option value="ISLAM" >Islam</option>
+                                <option value="MCGI" >Member Church of GOD International</option>
+                                </select> <br>
+
+                                <!--<p><a href="js.html" target="_blank"> JavaScript Tutorial</a> in new Window.</p>-->
+                            Personal Web Site: <br> <input type = "url" id="personalWebSite" name = "personalWebSite" placeholder = "http://rolandopmarcos.github.io"   /><br>
+                            <h4>Contact Detail:</h4>
+                            Primary Contact Phone (*): <br><input type = "text" id="phoneNumber" name = "phoneNumber" required   /> <br>
+                            Home Phone: <br><input type = "text" id="homePhoneNumber" name = "homePhoneNumber"   /> <br>
+                            Email (*)    : <br><input type = "email" id="email" name = "email" placeholder="email@example.com" required   /> <br>
+                            
+                            <h4> Remarks area:</h4>
+                            <textarea rows="6" cols="25" id="remark" name="remark"  >God is good!
+                            </textarea> <!-- formatting work as pre -->                
+                            
+                    
+                </div>
+             
+                <div class="col-md-3">
+                    <h4>Address Detail:</h4>            
+                        House Number : <br><input type = "text" id="houseNumber" name = "houseNumber"   /> <br>
+                        Bldg. Name:   <br><input type = "text" id="bldgNumber" name = "bldgNumber"   /> <br>
+                        Barangay : <br><input type = "text" id="brgyNumber" name = "brgyNumber"   /> <br>
+                        Street Number: <br><input type = "text" id="streetNumber" name = "streetNumber"    /> <br>
+                        Street Name: <br><input type = "text" id="streetName" name = "streetName"   /> <br>
+                        Years of Residency: <br><input type = "text" id="yearsOfResidency" name = "yearsOfResidency"   /> <br>                                                
+                        Region: <br><input type = "text" id="region" name = "region"   /> <br>
+                        City/Province: <br><input type = "text" id="city" name = "city"   /> <br>
+                        Country (*): <br><input type = "text" id="country" name = "country" required   /> <br>
+
+                    <h4>Work Detail:</h4>            
+                    Profession  : <br><input type = "text" id="profession" name = "profession"   /> <br>
+                    Work/Company: <br><input type = "text" id="company" name = "company"   /> <br>
+                    Contact #:    <br><input type = "text" id="companyPhone" name = "companyPhone"   /> <br>
+                    Place        : <br><input type = "text" id="companyPlace" name = "companyPlace"   /> <br>
+                    Web site     : <br><input type = "text" id="companyWebSite" name = "companyWebSite"   /> <br>
+
+                        
+                        
+                    <p id="outputAddUser"> </p>
+                                
+                </div>
+                <div class="col-md-3">
+                    <h4>File Upload:</h4>
+                    <!--class="file-field-wrapper"-->
+                    <div >
+                        <div style="margin: 10px 0;">
+                            <input type="file" id="file" name="file" accept=".pdf,.doc,.docx" size="25">
+                            <label for= "file" class="file-btn"> Select File: </label>
+                            <input type="text" id="fileName" name="fileName" class="custom-field" placeholder="No file name selected" readonly size="15">
+
+                            <span id="file-display" class="existing-name"> </span>
+                            <input type="hidden" id="existing-file-name" name="existing-file-name" />
+                            <input type="hidden" id="existing-file-path" name="existing-file-path" />
+                            <input type="hidden" id="existing-file-original" name="existing-file-original" />
+                            <input type="hidden" id="existing-file-url" name="existing-file-url" />            
+                            
+                        </div>
+
+                        <div style="margin: 10px 0;">
+                            <input type="file" id="fileImg" name="fileImg" accept="image/*" size="25" required>
+                            <label for= "fileImg" class="file-btn"> Select Image (*): </label>
+                            <input type="text" id="fileImgName" name="fileImgName" class="custom-field" placeholder="No image file name selected" readonly size="15">
+
+                            <span id="fileImg-display" class="existing-name"> </span>
+                            <input type="hidden" id="existing-fileImg-name" name="existing-fileImg-name" />
+                            <input type="hidden" id="existing-fileImg-path" name="existing-fileImg-path" />
+                            <input type="hidden" id="existing-fileImg-original" name="existing-fileImg-original" />
+                            <input type="hidden" id="existing-fileImg-url" name="existing-fileImg-url" />                                
+                        </div>
+                        <div style="margin: 10px 0;">
+                            <input type="file" id="fileVideo" name="fileVideo" accept="video/*" size="25">
+                            <label for= "fileVideo" class="file-btn"> Select Video: </label>
+                            <input type="text" id="fileVideoName" name="fileVideoName" class="custom-field" placeholder="No video file name selected" readonly size="15">
+
+                            <span id="fileVideo-display" class="existing-name"> </span>
+                            <input type="hidden" id="existing-fileVideo-name" name="existing-fileVideo-name" />
+                            <input type="hidden" id="existing-fileVideo-path" name="existing-fileVideo-path" />
+                            <input type="hidden" id="existing-fileVideo-original" name="existing-fileVideo-original" />
+                            <input type="hidden" id="existing-fileVideo-url" name="existing-fileVideo-url" />                                
+                        </div>
+                    </div><!-- comment -->
+
+                <div><!-- comment -->
+                <h4>Video:</h4>
+
+                <div >
+                    <video id="idVideo" width= "300" height= "240" 
+                           controls poster="" preload="metadata">
+                        <source src="" id="vidSrc" type="video/mp4">
+                        Your browser does not support video                        
+                    </video> 
+                </div>
+                
+                    <h4>Data Creation Detail:</h4>
+                        Created by  : <br><input type = "text" id="createdBy" name = "createdBy" disabled="disabled" value="admin" readonly /> <br>
+                        Date Created: <br><input type = "text" id="dateCreated" name = "dateCreated" disabled="disabled"  readonly/> <br>
+                                        <input type="hidden" id="timestamp" name="timestamp" />
+                        <p id="resultUpload"> </p>
+                
+                                        
+                
+            </div>
+
+                </div>
+                            
+           </div> <!-- class="row"> -->
+<!--           <div class="row"> 
+                <div class="col-md-12">
+            </div>-->
+      	</form> 
+        
+       
+
+        <style>
+            .existing-name {color: #2c3e50; margin-left: 8px; font-size: 0.9em;}
+            .existing-name a {color: #0066cc; text-decoration: none;}
+            
+            
+            input[type="file"] {
+                position: absolute;
+                opacity: 0;
+                width: 0;
+                height: 0;
+                pointer-events: none;
+            }
+            .file-btn, .crud-btn{
+                display: inline-block;
+                padding: 6px 12px;
+                background: #007bff;
+                color: white;
+                border-radius: 4px;
+                margin-right: 8px;
+                user-select: none;
+                
+            }
+            
+            
+            .file-btn:hover {
+                background: #0056b3;
+            }
+            .crud-btn:hover {
+                background: #0056b3;
+            }
+            .custom-field {
+                
+                padding: 6px 8px;
+                background: #f8f9fa;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+                min-width: 250px;
+            }
+        </style>
+
+	<script src="resource/js/myFirstWebPage.js"></script>    
+        <script src="resource/js/jquery.min.js"></script>
+	<script src="resource/js/bootstrap.js"></script>
+	<script src="resource/js/bootstrap.min.js"></script>       
+	<script src="resource/js/my_jquery.js"></script>     
+  	<script src="resource/js/addPerson.js"></script>
+
+        
+
+
+        <!--<script src="resource/js/master.js"></script>-->
+			
+
+		
+    </body>
+
+</html>
+
+

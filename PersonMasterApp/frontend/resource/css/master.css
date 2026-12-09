@@ -1,0 +1,42 @@
+.p_font {
+    font-variant: small-caps;
+    font-style: italic;
+    font-size: smaller
+    
+    
+}
+
+/* makes list items focusable first */ 
+.list-item {
+    padding: 10px 15px;
+    cursor: pointer;
+    border-bottom: 1px solid #eee;
+    /*background-color: lightgreen;*/ 
+    
+    
+    
+    /*transition: background-color 0.2s;*/
+}
+/*#e3f2fd; lightblue - change to any color*/
+.list-item:focus {
+    background-color: #c8e6c9;  
+    outline: none;  /*removes default browser outline  */
+    
+}
+ /*highlight the first item #e3f2fd; lightblue - change to any color*/
+/*.list-item:first-child {
+    background-color: #c8e6c9;  
+}*/
+
+ /*keep your click selected style*/
+.list-item-selected {
+    background-color: #c8e6c9;  /*#e3f2fd; lightblue - change to any color*/
+    color: black;
+}
+
+.pre-scrollable-memberids {
+  max-height: 600px;
+  overflow-y: scroll;
+}
+
+/*fieldset{border:1px solid #c0c0c0;margin:0 2px;padding:.35em .625em .75em}*/

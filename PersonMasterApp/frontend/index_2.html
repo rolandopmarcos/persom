@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Person Master App</title>
+        <link href="resource/css/bootstrap.min.css" rel="stylesheet">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="resource/css/w3.css">
+        <link rel="stylesheet" type="text/css" href="resource/css/myFirstWebPage.css">
+        
+        
+        
+    </head>
+<!--cadetblue-->
+    <body   style="background-color: lightgreen"  >  
+        <div class="w3-margin-right w3-margin-left">  
+
+            <div class="row"   style="background-color: bisque;">
+                <div class="col-md-1 w3-right-align w3-margin-top w3-margin-top">
+                    <img  src="resource\Img\circle-image-myportpic.png" id="userIdPic" name="userIdPic" style="width:85%;height:40%;" alt="Avatar">
+                    
+                </div>
+                <div class="col-md-2 w3-left-align w3-margin-top w3-margin-top">
+                    <label for="name">My name is : </label><br>
+                    <span><input type = "text" id="name" name = "name" size="10" readonly/> </span>
+                    <span><input type = "text" id="userId" name = "userId" size="10"/> </span>
+                    
+                </div>
+                
+                <div class="col-md-7 ">
+                    <p class="c_cust_header" > Person Creation Management</p>  
+                </div>
+                <div class="col-md-2 w3-right-align ">
+                    <!--<div class="w3-right-align w3-display-bottomright">-->
+                        <img class="w3-text-white  w3-margin-right"
+                                src="resource\Img\star-transparent.gif"
+                                style="width:50%" alt="Avatar">
+                    <!--</div>-->
+                    <div class="w3-display-bottomright w3-margin-right ">
+                        <a class="c_head w3-text-white w3-right-align ">Star Connect</a>
+                    </div>                    
+                </div>
+            </div> 
+
+            <div class="row">
+            <div class="w3-quarter w3-right-align   w3-margin-top w3-margin-bottom ">                 
+                <center>
+                <input class="crud-btn" type = "button"  id="btnBack" onClick="backToMainPage(event)" value = "Exit"> <br><br><br><br>
+                
+                <input type = "button" class="crud-btn" id="btnNew" onClick="addPerson(event)" value = "New"/><br><br>
+                <input type = "button" class="crud-btn"   id="btnOpen" onClick="openPerson(event)" value = "Open"><br><br>
+                <input type = "button" class="crud-btn"   id="btnDelete" onClick="deletePerson(event)" value = "Delete"><br><br>
+                <input type = "button" class="crud-btn"   id="btnRefresh" onClick="refreshPerson(event)" value = "Refresh"><br><br>
+                
+                </center>                
+
+            </div> <!-- class="w3-quarter w3-left" -->                
+                <!-- End Left Column -->
+                
+                
+            <div class="w3-threequarter ">  
+                
+                <!--<div class="w3-left-align" style="position: fixed">-->
+                <div class="w3-left-align">
+                    <div class="row w3-margin-right">
+ 	                <div class="panel-body"> 
+		            <form class="form-horizontal pre-scrollable"  id="userForm" style="width=600;height=400" >
+                                        
+
+                                    <div class="form-group">
+                                        
+<!--			                <div class="col-md-1 control-label">
+                                            Pic
+			                </div>
+
+                                        <div class="col-md-1 control-label">
+                                            Id
+			                </div>
+
+                                        <div class="col-md-4 control-label">
+                                            Person Name (F-M=L-S)
+			                </div>
+			                <div class="col-md-1 control-label">
+                                            Age/Gender
+			                </div>
+                                        
+			                <div class="col-md-1 control-label">
+                                            Birthdate
+			                </div>
+			                <div class="col-md-1 control-label">
+                                            Church
+			                </div>
+			                <div class="col-md-1 control-label" >
+                                            Primary Contact/Email
+			                </div>
+
+                                        <div class="col-md-2 control-label" >
+                                            Street name/City
+			                </div>-->
+
+<!--			                <div class="col-md-1 control-label" >
+                                            Work/Profession/Company
+			                </div>-->
+                                        
+
+                                        
+		                    </div><hr>
+                                    
+                                    <p id="outputPersons"> </p>
+
+		            </form>
+                            <form class="form-horizontal pre-scrollable-search"  id="searchForm" style="width=600;height=200" >                            
+                                <div class="form-group">
+
+                                    <div class="row"   style="background-color: bisque;" >
+                                        <center>
+                                            <div class="col-md-offset-2 col-md-2 w3-left-align">
+                                                <label >Key </label>                                            
+                                            </div>
+                                            <div class="col-md-1 w3-left-align">
+                                                <label >Optr </label>                                            
+                                            </div>
+                                            
+                                            <div class="col-md-3 w3-left-align">
+                                                <label >Value </label><br>                                            
+                                            </div>
+                                            <div class="col-md-4 w3-left-align">
+                                                <input type = "submit" class="crud-btn" id="btnSearch" onClick="searchByCriteria(event)" value = "Search"/>
+                                            </div>
+                                        </center> 
+                                        <center>
+                                            <div class="col-md-offset-2 col-md-2 w3-left-align">
+                                                <select class="searchCriteria" id="criteriaKey" name="criteriaKey" >
+                                                    <option value="firstName" selected>First Name</option>
+                                                    <option value="middleName" >Middle Name</option>
+                                                    <option value="lastName" >Last Name</option>
+                                                    <option  value="birthDate" >Birth Date</option>
+                                                    <option  value="age" >Age as of ToDate</option>                                                   
+                                                    <option  value="personType" >Person Type</option>
+                                                    <option  value="company" >Work/Company</option>
+                                                    <option  value="add-brgy" >Add-Barangay</option>
+                                                    <option  value="add-Street" >Add-Street</option>
+                                                    <option  value="add-City" >Add-City</option>
+                                                    <option  value="add-region" >Add-Region</option>
+                                                    <option  value="add-Country" >Add-Country</option>
+                                                </select>
+                                                
+                                            </div>
+                                            <div class="col-md-1 w3-left-align">
+                                                <select class="searchCriteriaOperator" id="criteriaOptr" name="criteriaOptr" >
+                                                    <option value="=" selected>=</option>
+                                                    <option value="<" ><</option>
+                                                    <option value=">" >></option>
+                                                    <option  value="<>" ><></option>
+                                                    <option  value=">=" >>=</option>                                                   
+                                                    <option  value="<=" ><=</option>
+                                                    <option  value="like" >like</option>
+                                                </select>
+                                            </div>
+                
+                                            <div class="col-md-7 w3-left-align">
+                                                <input class="searchKeyValue" type = "text"  id="searchKeyValue" size="15" name="searchKeyValue">                                            
+                                            </div>
+<!--                                            <div class="col-md-4 w3-left-align">
+                                                <input type = "button" class="crud-btn" id="btnAddSearchCriteria" onClick="addSearchCriteria(event)" value = "Add Criteria"/>
+                                            </div>-->
+
+                                            
+                                        </center> <br>
+                                        <center>
+                                            <div class="col-md-offset-2 col-md-2 w3-left-align">
+                                                <select class="searchCriteria" id="criteriaKey" name="criteriaKey" >
+                                                    <option value="firstName" >First Name</option>
+                                                    <option value="middleName" >Middle Name</option>
+                                                    <option value="lastName" selected>Last Name</option>
+                                                    <option  value="birthDate" >Birth Date</option>
+                                                    <option  value="age" >Age as of ToDate</option>                                                   
+                                                    <option  value="personType" >Person Type</option>
+                                                    <option  value="company" >Work/Company</option>
+                                                    <option  value="add-brgy" >Add-Barangay</option>
+                                                    <option  value="add-Street" >Add-Street</option>
+                                                    <option  value="add-City" >Add-City</option>
+                                                    <option  value="add-region" >Add-Region</option>
+                                                    <option  value="add-Country" >Add-Country</option>
+                                                </select>
+                                                
+                                            </div>
+                                            <div class="col-md-1 w3-left-align">
+                                                <select class="searchCriteriaOperator" id="criteriaOptr" name="criteriaOptr" >
+                                                    <option value="=" selected>=</option>
+                                                    <option value="<" ><</option>
+                                                    <option value=">" >></option>
+                                                    <option  value="<>" ><></option>
+                                                    <option  value=">=" >>=</option>                                                   
+                                                    <option  value="<=" ><=</option>
+                                                    <option  value="like" >like</option>
+                                                </select>
+                                            </div>
+                
+                                            <div class="col-md-7 w3-left-align">
+                                                <input class="searchKeyValue" type = "text"  id="searchKeyValue" size="15" name="searchKeyValue">                                            
+                                            </div>
+<!--                                            <div class="col-md-4 w3-left-align">
+                                            </div>-->
+
+                                            
+                                        </center> 
+
+                                        <center>
+                                            <div class="col-md-offset-2 col-md-2 w3-left-align">
+                                                <select class="searchCriteria" id="criteriaKey" name="criteriaKey" >
+                                                    <option value="firstName" >First Name</option>
+                                                    <option value="middleName" selected>Middle Name</option>
+                                                    <option value="lastName" >Last Name</option>
+                                                    <option  value="birthDate" >Birth Date</option>
+                                                    <option  value="age" >Age as of ToDate</option>                                                   
+                                                    <option  value="personType" >Person Type</option>
+                                                    <option  value="company" >Work/Company</option>
+                                                    <option  value="add-brgy" >Add-Barangay</option>
+                                                    <option  value="add-Street" >Add-Street</option>
+                                                    <option  value="add-City" >Add-City</option>
+                                                    <option  value="add-region" >Add-Region</option>
+                                                    <option  value="add-Country" >Add-Country</option>
+                                                </select>
+                                                
+                                            </div>
+                                            <div class="col-md-1 w3-left-align">
+                                                <select class="searchCriteriaOperator" id="criteriaOptr" name="criteriaOptr" >
+                                                    <option value="=" selected>=</option>
+                                                    <option value="<" ><</option>
+                                                    <option value=">" >></option>
+                                                    <option  value="<>" ><></option>
+                                                    <option  value=">=" >>=</option>                                                   
+                                                    <option  value="<=" ><=</option>
+                                                    <option  value="like" >like</option>
+                                                </select>
+                                            </div>
+                
+                                            <div class="col-md-7 w3-left-align">
+                                                <input class="searchKeyValue" type = "text"  id="searchKeyValue" size="15" name="searchKeyValue">                                            
+                                            </div>
+<!--                                            <div class="col-md-4 w3-left-align">
+                                            </div>-->
+
+                                            
+                                        </center> 
+                                        
+                                        <center>
+                                            <div class="col-md-offset-2 col-md-2 w3-left-align">
+                                                <select class="searchCriteria" id="criteriaKey" name="criteriaKey" >
+                                                    <option value="firstName" >First Name</option>
+                                                    <option value="middleName" >Middle Name</option>
+                                                    <option value="lastName" >Last Name</option>
+                                                    <option  value="birthDate" selected>Birth Date</option>
+                                                    <option  value="age" >Age as of ToDate</option>                                                   
+                                                    <option  value="personType" >Person Type</option>
+                                                    <option  value="company" >Work/Company</option>
+                                                    <option  value="add-brgy" >Add-Barangay</option>
+                                                    <option  value="add-Street" >Add-Street</option>
+                                                    <option  value="add-City" >Add-City</option>
+                                                    <option  value="add-region" >Add-Region</option>
+                                                    <option  value="add-Country" >Add-Country</option>
+                                                </select>
+                                                
+                                            </div>
+                                            <div class="col-md-1 w3-left-align">
+                                                <select class="searchCriteriaOperator" id="criteriaOptr" name="criteriaOptr" >
+                                                    <option value="=" selected>=</option>
+                                                    <option value="<" ><</option>
+                                                    <option value=">" >></option>
+                                                    <option  value="<>" ><></option>
+                                                    <option  value=">=" >>=</option>                                                   
+                                                    <option  value="<=" ><=</option>
+                                                    <option  value="like" >like</option>
+                                                </select>
+                                            </div>
+                
+                                            <div class="col-md-7 w3-left-align">
+                                                <input class="searchKeyValue" type = "text"  id="searchKeyValue" size="15" name="searchKeyValue">                                            
+                                            </div>
+<!--                                            <div class="col-md-4 w3-left-align">
+                                            </div>-->
+
+                                            
+                                        </center> 
+                                        
+                                        <center>
+                                            <div class="col-md-offset-2 col-md-2 w3-left-align">
+                                                <select class="searchCriteria" id="criteriaKey" name="criteriaKey" >
+                                                    <option value="firstName" >First Name</option>
+                                                    <option value="middleName" >Middle Name</option>
+                                                    <option value="lastName" >Last Name</option>
+                                                    <option  value="birthDate" >Birth Date</option>
+                                                    <option  value="age" >Age as of ToDate</option>                                                   
+                                                    <option  value="personType" selected>Person Type</option>
+                                                    <option  value="company" >Work/Company</option>
+                                                    <option  value="add-brgy" >Add-Barangay</option>
+                                                    <option  value="add-Street" >Add-Street</option>
+                                                    <option  value="add-City" >Add-City</option>
+                                                    <option  value="add-region" >Add-Region</option>
+                                                    <option  value="add-Country" >Add-Country</option>
+                                                </select>
+                                                
+                                            </div>
+                                            <div class="col-md-1 w3-left-align">
+                                                <select class="searchCriteriaOperator" id="criteriaOptr" name="criteriaOptr" >
+                                                    <option value="=" selected>=</option>
+                                                    <option value="<" ><</option>
+                                                    <option value=">" >></option>
+                                                    <option  value="<>" ><></option>
+                                                    <option  value=">=" >>=</option>                                                   
+                                                    <option  value="<=" ><=</option>
+                                                    <option  value="like" >like</option>
+                                                </select>
+                                            </div>
+                
+                                            <div class="col-md-7 w3-left-align">
+                                                <input class="searchKeyValue" type = "text"  id="searchKeyValue" size="15" name="searchKeyValue">                                            
+                                            </div>
+<!--                                            <div class="col-md-4 w3-left-align">
+                                            </div>-->
+
+                                            
+                                        </center> 
+
+                                        <center>
+                                            <div class="col-md-offset-2 col-md-2 w3-left-align">
+                                                <select class="searchCriteria" id="criteriaKey" name="criteriaKey" >
+                                                    <option value="firstName" >First Name</option>
+                                                    <option value="middleName" >Middle Name</option>
+                                                    <option value="lastName" >Last Name</option>
+                                                    <option  value="birthDate" >Birth Date</option>
+                                                    <option  value="age" >Age as of ToDate</option>                                                   
+                                                    <option  value="personType" >Person Type</option>
+                                                    <option  value="company" selected>Work/Company</option>
+                                                    <option  value="add-brgy" >Add-Barangay</option>
+                                                    <option  value="add-Street" >Add-Street</option>
+                                                    <option  value="add-City" >Add-City</option>
+                                                    <option  value="add-region" >Add-Region</option>
+                                                    <option  value="add-Country" >Add-Country</option>
+                                                </select>
+                                                
+                                            </div>
+                                            <div class="col-md-1 w3-left-align">
+                                                <select class="searchCriteriaOperator" id="criteriaOptr" name="criteriaOptr" >
+                                                    <option value="=" selected>=</option>
+                                                    <option value="<" ><</option>
+                                                    <option value=">" >></option>
+                                                    <option  value="<>" ><></option>
+                                                    <option  value=">=" >>=</option>                                                   
+                                                    <option  value="<=" ><=</option>
+                                                    <option  value="like" >like</option>
+                                                </select>
+                                            </div>
+                
+                                            <div class="col-md-3 w3-left-align">
+                                                <input class="searchKeyValue" type = "text"  id="searchKeyValue" size="15" name="searchKeyValue">                                            
+                                            </div>
+<!--                                            <div class="col-md-4 w3-left-align">
+                                            </div>-->
+                                            <div class="col-md-4 w3-left-align">
+                                                <input type = "button" class="crud-btn" id="btnAddSearchCriteria" onClick="addSearchCriteria(event)" value = "Add Criteria"/>
+                                            </div>
+
+
+                                            
+                                        </center> 
+                                        
+                                        <p id="searchCriteriaItem"> </p>
+                                        
+<!--                                        <center>
+                                            <div class="col-md-offset-2 col-md-2 w3-left-align">
+                                                <select id="criteriaKey" name="criteriaKey" >
+                                                    <option value="firstName" selected>First Name</option>
+                                                    <option value="middleName" >Middle Name</option>
+                                                    <option value="lastName" >Last Name</option>
+                                                    <option  value="birthDate" >Birth Date</option>
+                                                    <option  value="age" >Age as of ToDate</option>                                                   
+                                                    <option  value="personType" >Person Type</option>
+                                                    <option  value="company" >Work/Company</option>
+                                                    <option  value="add-brgy" >Add-Barangay</option>
+                                                    <option  value="add-Street" >Add-Street</option>
+                                                    <option  value="add-City" >Add-City</option>
+                                                    <option  value="add-region" >Add-Region</option>
+                                                    <option  value="add-Country" >Add-Country</option>
+                                                </select>
+                                                
+                                            </div>
+                                            <div class="col-md-1 w3-left-align">
+                                                <select id="criteriaOptr" name="criteriaOptr" >
+                                                    <option value="=" selected>=</option>
+                                                    <option value="<" ><</option>
+                                                    <option value=">" >></option>
+                                                    <option  value="<>" ><></option>
+                                                    <option  value=">=" >>=</option>                                                   
+                                                    <option  value="<=" ><=</option>
+                                                    <option  value="like" >like</option>
+                                                </select>
+                                            </div>
+                                            
+                
+                                            <div class="col-md-3 w3-left-align">
+                                                <input class="searchKeyValue" type = "text"  id="searchKeyValue" size="15" name="searchKeyValue">                                            
+                                            </div>
+                                        </center>-->
+
+                                        
+                                    </div> 
+
+                                        
+<!--                                        <div class="col-md-12 " >                                   
+                                            <center>
+                                                
+                                            <input class="searchTitle" type = "text"  id="searchTitle" size="70" name="searchTitle">                                            
+                                            <input type = "submit" class="crud-btn" id="btnSearch" onClick="searchPosts(event)" value = "Search"/>
+                                            <input class="crud-btn" type = "button"  id="btnBack" onClick="backToMainPage(event)" value = "Back">
+                                            <input class="searchTitle" type = "text"  id="searchTitle" size="70" name="searchTitle">                                            
+                                            <input type = "submit" class="crud-btn" id="btnSearch" onClick="searchPosts(event)" value = "Search"/>
+                                            <input class="crud-btn" type = "button"  id="btnBack" onClick="backToMainPage(event)" value = "Back"><br>
+                                            
+                                            <input class="searchTitle" type = "text"  id="searchTitle" size="70" name="searchTitle">                                            
+                                            <input type = "submit" class="crud-btn" id="btnSearch" onClick="searchPosts(event)" value = "Search"/>
+                                            <input class="crud-btn" type = "button"  id="btnBack" onClick="backToMainPage(event)" value = "Back">
+                                            <input class="searchTitle" type = "text"  id="searchTitle" size="70" name="searchTitle">                                            
+                                            <input type = "submit" class="crud-btn" id="btnSearch" onClick="searchPosts(event)" value = "Search"/>
+                                            <input class="crud-btn" type = "button"  id="btnBack" onClick="backToMainPage(event)" value = "Back">
+
+                                            </center>
+                                        </div>-->
+                                </div><hr>
+                                
+		            </form>
+
+	                <hr>
+                        </div> 
+                        <!-- comment -->
+                </div> 
+	            
+                </div>
+                <br/><br/>
+            </div>  <!--<div class="w3-threequarter ">-->
+            </div> <!--class="row"-->
+        <br/>
+        </div>
+        
+        <!-- End Page Container -->
+
+       
+        <style >
+            .existing-name {color: #2c3e50; margin-left: 8px; font-size: 0.9em;}
+            .existing-name a {color: #0066cc; text-decoration: none;}            
+            
+            input[type="file"] {
+                position: absolute;
+                opacity: 0;
+                width: 0;
+                height: 0;
+                pointer-events: none;
+            }
+            .file-btn, .crud-btn{
+                display: inline-block;
+                padding: 6px 12px;
+                background: #007bff;
+                color: white;
+                border-radius: 4px;
+                margin-right: 8px;
+                user-select: none;
+                
+            }
+            
+            
+            .file-btn:hover {
+                background: #0056b3;
+            }
+            
+            
+            .crud-btn:hover {
+                background: #0056b3;
+            }
+            .custom-field {
+                
+                padding: 6px 8px;
+                background: #f8f9fa;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+                min-width: 250px;
+            }
+            
+            
+             </style>
+
+        <script src="resource/js/jquery.min.js"></script>
+    	<script src="resource/js/bootstrap.min.js"></script>
+        <script src="resource/js/my_jquery.js"></script>
+        <script src="resource/js/master.js"></script>
+  
+    </body>
+
+</html>
+
+
