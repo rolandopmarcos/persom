@@ -1,0 +1,82 @@
+{
+  "2026-145": {
+    "personType": "Family",
+    "personId": "2026-145",
+    "firstName": "rolando",
+    "middleName": "portugal",
+    "lastName": "marcos",
+    "suffixName": "",
+    "age": "",
+    "gender": "M",
+    "civilStat": "S",
+    "birthDate": "1971-04-07",
+    "placeOfBirth": "",
+    "citizenship": "Filipino",
+    "churchRel": "ChristianFellow",
+    "personalWebSite": "http://rolandopmarcos.github.io",
+    "phoneNumber": "09694539576",
+    "homePhoneNumber": "",
+    "email": "rolandopmarcos@gmail.com",
+    "remark": "God is good!\r\n                            ",
+    "houseNumber": "",
+    "bldgNumber": "",
+    "brgyNumber": "",
+    "streetNumber": "892 blk 11 lot 111 san marcos st.",
+    "streetName": "Old Santa Mesa",
+    "region": "Ncr",
+    "yearsOfResidency": "",
+    "city": "manila",
+    "country": "Philippines",
+    "profession": "",
+    "company": "",
+    "companyPhone": "",
+    "companyPlace": "",
+    "companyWebSite": "",
+    "file": "undefined",
+    "fileImg": "undefined",
+    "fileVideo": "undefined",
+    "createdBy": "PM1",
+    "dateCreated": "2026-11-25T00:47:31.576Z",
+    "timestamp": "1795567651576",
+    "idMembership": [
+      {
+        "memberId": "0123456789-1",
+        "status": "A",
+        "orgGroup": "PhilSys",
+        "texts": "National Id",
+        "dateIssue": "2026-11-25",
+        "dateExpire": ""
+      },
+      {
+        "memberId": "12-1234567896-123",
+        "status": "A",
+        "orgGroup": "TIN",
+        "texts": "Tax Iden",
+        "dateIssue": "2026-11-30",
+        "dateExpire": ""
+      }
+    ],
+    "files": {
+      "file": {
+        "originalname": null,
+        "filename": null,
+        "path": "../uploads/null",
+        "size": null,
+        "type": null
+      },
+      "fileImg": {
+        "originalname": "star-transparent.gif",
+        "filename": "1795567651528-star-transparent.gif",
+        "path": "../uploads/1795567651528-star-transparent.gif",
+        "size": 788745
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250130_13_53_17_Pro.mp4",
+        "filename": "1795567651543-WIN_20250130_13_53_17_Pro.mp4",
+        "path": "../uploads/1795567651543-WIN_20250130_13_53_17_Pro.mp4",
+        "size": 967160,
+        "type": null
+      }
+    }
+  }
+}

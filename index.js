@@ -8,7 +8,7 @@ const fs = require('fs').promises;
 const url = require('url');
 
 
-const BACKEND_URL_USER = "http://http://192.168.1.148/:3100";
+const BACKEND_URL_USER = "http://192.168.1.148/:3100";
 
 const app = express();
 //const PORT = 3002;

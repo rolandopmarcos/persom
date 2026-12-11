@@ -1,0 +1,164 @@
+{
+  "1": {
+    "name": "RolandoM",
+    "userId": "IamPost",
+    "title": "First test of Post with search title field",
+    "texts": "iam testing the search posts from the title field\r\n\r\n                ",
+    "file": "undefined",
+    "id": 1,
+    "timestamp": 1790584743783,
+    "dateCreated": "2026-09-28T08:39:03.783Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "desert_pic.jpg",
+        "filename": "1790584742702-desert_pic.jpg",
+        "path": "../uploads/1790584742702-desert_pic.jpg",
+        "size": 44436,
+        "type": "image/jpeg"
+      },
+      "fileVideo": {
+        "originalname": "Carpenters - I Won t Last A Day Without You (Lyrics).mp4",
+        "filename": "1790584742703-Carpenters---I-Won-t-Last-A-Day-Without-You-(Lyrics).mp4",
+        "path": "../uploads/1790584742703-Carpenters---I-Won-t-Last-A-Day-Without-You-(Lyrics).mp4",
+        "size": 4882915,
+        "type": "video/mp4"
+      }
+    }
+  },
+  "2": {
+    "name": "RolandoM",
+    "userId": "IamPost",
+    "title": "Second test of post with search title field",
+    "texts": "let me try again.\r\n                ",
+    "file": "undefined",
+    "id": 2,
+    "timestamp": 1790615661199,
+    "dateCreated": "2026-09-28T17:14:21.199Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "WIN_20250204_13_52_34_Pro.jpg",
+        "filename": "1790615661186-WIN_20250204_13_52_34_Pro.jpg",
+        "path": "../uploads/1790615661186-WIN_20250204_13_52_34_Pro.jpg",
+        "size": 72983,
+        "type": "image/jpeg"
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250130_13_53_17_Pro.mp4",
+        "filename": "1790615661188-WIN_20250130_13_53_17_Pro.mp4",
+        "path": "../uploads/1790615661188-WIN_20250130_13_53_17_Pro.mp4",
+        "size": 967160,
+        "type": "video/mp4"
+      }
+    }
+  },
+  "19": {
+    "name": "RolandoPM",
+    "userId": "IamPost2",
+    "title": "wait",
+    "texts": "Type your new post here...\r\n\r\n                ",
+    "file": "undefined",
+    "id": 19,
+    "timestamp": 1790757948121,
+    "dateCreated": "2026-09-30T08:45:48.121Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "catpic.jpg",
+        "filename": "1790757948104-catpic.jpg",
+        "path": "../uploads/1790757948104-catpic.jpg",
+        "size": 7510,
+        "type": "image/jpeg"
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250130_13_53_17_Pro.mp4",
+        "filename": "1790757948105-WIN_20250130_13_53_17_Pro.mp4",
+        "path": "../uploads/1790757948105-WIN_20250130_13_53_17_Pro.mp4",
+        "size": 967160,
+        "type": "video/mp4"
+      }
+    }
+  },
+  "20": {
+    "name": "RolandoM",
+    "userId": "IamPost",
+    "title": "let me try again",
+    "texts": "once again to this post\r\n                ",
+    "file": "undefined",
+    "id": 20,
+    "timestamp": 1790760139516,
+    "dateCreated": "2026-09-30T09:22:19.516Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "star-transparent.gif",
+        "filename": "1790760139497-star-transparent.gif",
+        "path": "../uploads/1790760139497-star-transparent.gif",
+        "size": 788745,
+        "type": "image/gif"
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250130_13_53_17_Pro.mp4",
+        "filename": "1790760139505-WIN_20250130_13_53_17_Pro.mp4",
+        "path": "../uploads/1790760139505-WIN_20250130_13_53_17_Pro.mp4",
+        "size": 967160,
+        "type": "video/mp4"
+      }
+    }
+  },
+  "21": {
+    "name": "Elisa",
+    "userId": "PIA1",
+    "title": "elisa posting a message",
+    "texts": "Kumusta mga people. Maraming salamat.\r\n                ",
+    "file": "undefined",
+    "id": 21,
+    "timestamp": 1790947843865,
+    "dateCreated": "2026-10-02T13:30:43.865Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "20250501_OHR.PinkPlumeria_EN-US3595771407_UHD_bing.jpg",
+        "filename": "1790947843580-20250501_OHR.PinkPlumeria_EN-US3595771407_UHD_bing.jpg",
+        "path": "../uploads/1790947843580-20250501_OHR.PinkPlumeria_EN-US3595771407_UHD_bing.jpg",
+        "size": 499755,
+        "type": "image/jpeg"
+      },
+      "fileVideo": {
+        "originalname": "WIN_20250127_17_05_51_Pro.mp4",
+        "filename": "1790947843587-WIN_20250127_17_05_51_Pro.mp4",
+        "path": "../uploads/1790947843587-WIN_20250127_17_05_51_Pro.mp4",
+        "size": 25448565,
+        "type": "video/mp4"
+      }
+    }
+  },
+  "22": {
+    "name": "Elisa",
+    "userId": "PM1",
+    "title": "post with new pic",
+    "texts": "testing a post with new pic\r\n\r\n                ",
+    "file": "undefined",
+    "id": 22,
+    "timestamp": 1791429665344,
+    "dateCreated": "2026-10-08T03:21:05.344Z",
+    "files": {
+      "file": null,
+      "fileImg": {
+        "originalname": "id_pic_white.jpg.png",
+        "filename": "1791429665287-id_pic_white.jpg.png",
+        "path": "../uploads/1791429665287-id_pic_white.jpg.png",
+        "size": 2482048,
+        "type": "image/png"
+      },
+      "fileVideo": {
+        "originalname": "VID_20190419_095545.mp4",
+        "filename": "1791429665310-VID_20190419_095545.mp4",
+        "path": "../uploads/1791429665310-VID_20190419_095545.mp4",
+        "size": 3431879,
+        "type": "video/mp4"
+      }
+    }
+  }
+}
