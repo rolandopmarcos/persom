@@ -1,8 +1,10 @@
     	   //replace eoth your render backend url 
            //const BACKEND_URL = "http://localhost:3100";
             const BACKEND_URL = "";
-            const BACKEND_URL_USER = "http://192.168.1.148:3001";            
-//          const BACKEND_URL = "https://your-backend-name.onrender.com";
+//            const BACKEND_URL_USER = "http://192.168.1.148:3001";    https://use-theapp.onrender.com        
+            const BACKEND_URL_USER = "https://use-theapp.onrender.com";            
+
+            //          const BACKEND_URL = "https://your-backend-name.onrender.com";
             const loginField = document.getElementById("login");
             const passwordField = document.getElementById("password");
             //const emailField = document.getElementById("email");
@@ -95,7 +97,9 @@
                                 window.location.href=`http://192.168.1.148:3100/frontend/index.html`; //ThePageBook
                             else if (resultData.userData.userApp === 'PersonApp')
                             {
-                                window.location.href=`http://192.168.1.148:3200/index.html?userData=${userJSON}&src_port=${port}`; //ThePageBook
+//                                window.location.href=`http://192.168.1.148:3200/index.html?userData=${userJSON}&src_port=${port}`; //ThePageBook
+                                window.location.href=`https://personapp-zd4n.onrender.com/index.html?userData=${userJSON}&src_port=${port}`; //ThePageBook
+
                                 ///alert(window.location.href);
                             }
                         
@@ -105,7 +109,9 @@
                     
                         }
                          else {
-                            document.location.href=`http://192.168.1.148:3100/frontend/viewMyAccount.html?userData=${userJSON}&src_port=${port}`; //`frontend/viewMyAccount.html?userData=${userJSON}`; 
+                            document.location.href=`https://userapp-abbe.onrender.com/frontend/viewMyAccount.html?userData=${userJSON}&src_port=${port}`; //`frontend/viewMyAccount.html?userData=${userJSON}`; 
+
+//                            document.location.href=`http://192.168.1.148:3100/frontend/viewMyAccount.html?userData=${userJSON}&src_port=${port}`; //`frontend/viewMyAccount.html?userData=${userJSON}`; 
                             //   return;
                         }
 
@@ -146,8 +152,10 @@ $(function() {
         $('#b_primary').on('click', 
 		function(){ 
            // alert('button clicked 3100 ' + src_port + '  ' + port);
-                    document.location.href=`http://192.168.1.148:3100/createNewAccount.html?src_port=${port}`;
-                    });
+//                    document.location.href=`http://192.168.1.148:3100/createNewAccount.html?src_port=${port}`;
+                    document.location.href=`https://userapp-abbe.onrender.com/createNewAccount.html?src_port=${port}`;
+
+                });
         });
 //$(function() {
 //        $('#b_danger').on('click', 
