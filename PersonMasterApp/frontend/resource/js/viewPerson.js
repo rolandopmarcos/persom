@@ -21,7 +21,7 @@
             userIdField.value = appUser;
             
             const userIdPicField = document.getElementById("userIdPic");
-            userIdPicField.src =`http://192.168.1.148:3100/${user.idPic.path}`;
+            userIdPicField.src =`https://userapp-abbe.onrender.com/${user.idPic.path}`;
             
             const nameField = document.getElementById("name");
             nameField.value = user.name;
@@ -218,7 +218,7 @@
             async function backToMainPage(e) {
                 e.preventDefault();
 //                window.open(`http://localhost:3300/index.html?userData=${userJSON}`,`_self`);http://localhost:3100/index.html
-                window.open(`http://192.168.1.148:3200/index.html?userData=${userJSON}`,`_self`);
+                window.open(`https://personapp-zd4n.onrender.com/index.html?userData=${userJSON}`,`_self`);
                 
             }
 

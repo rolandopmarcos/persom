@@ -147,7 +147,7 @@
             async function backToMainPage(e) {
                 e.preventDefault();
 //                window.open(`http://localhost:3300/index.html?userData=${userJSON}`,`_self`);http://localhost:3100/index.html
-                window.open(`http://192.168.1.148:3002/index.html`,`_self`);
+                window.open(` https://personapp-zd4n.onrender.com/index.html`,`_self`);
                 
             }
 

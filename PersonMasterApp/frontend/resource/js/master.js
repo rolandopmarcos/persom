@@ -49,7 +49,9 @@
             nameField.value = user.name;
             userField.value = user.user;
             //userIdPicField.src = 'http://localhost:3100/uploads/' + user.idPic.filename;
-            userIdPicField.src =`http://192.168.1.148:3100/${user.idPic.path}`;
+//            userIdPicField.src =`http://192.168.1.148:3100/${user.idPic.path}`;
+
+            userIdPicField.src =` https://userapp-abbe.onrender.com/${user.idPic.path}`;
             //localhost:3300/uploads/1790737395270-catpic.jpg  ../uploads/1790737395270-catpic.jpg
           // alert('user.idPic.path '+ location.pathname + ' ' + user.idPic.path + ' ' + userIdPicField.src);
             
@@ -180,7 +182,10 @@
                 //window.location.href="http://localhost:3300/index.html?userData=" + userJSON; //UseTheApp
 
 //                window.open(`http://localhost:3000/index.html?userData=${userJSON}`,`_self`);
-                window.open(`http://192.168.1.148:3002/index.html?userData=${userJSON}`,`_self`);
+//                window.open(`http://192.168.1.148:3002/index.html?userData=${userJSON}`,`_self`);
+                window.open(`https://personapp-zd4n.onrender.com/index.html?userData=${userJSON}`,`_self`);
+
+               //https://personapp-zd4n.onrender.com
 
             }
 
@@ -220,7 +225,9 @@
                     //const user = JSON.parse(decodeURIComponent(userJSON));
                     //personJSON = encodeURIComponent(JSON.stringify(user));
                     
-                document.location.href=`http://192.168.1.148:3200/viewPerson.html?userData=${userJSON}&personData=${personJSON}`;
+//                document.location.href=`http://192.168.1.148:3200/viewPerson.html?userData=${userJSON}&personData=${personJSON}`;
+                document.location.href=` https://personapp-zd4n.onrender.com/viewPerson.html?userData=${userJSON}&personData=${personJSON}`;
+
                 
             }
            
@@ -676,7 +683,7 @@
                                     dateCreated: person.dateCreated,
                                     currentAppUser: `${appUser}`,                                    
                                     texts: person.texts,
-                                    idPic: `http://192.168.1.148:3100/${userPic.path}`  //person?.files?.fileImg?.path// 
+                                    idPic: `https://userapp-abbe.onrender.com/${userPic.path}`  //person?.files?.fileImg?.path// 
                                 };
                             const personJSON = encodeURIComponent(JSON.stringify(personData));
                             //const user = JSON.parse(decodeURIComponent(userJSON));
@@ -1043,7 +1050,7 @@
             async function addPerson(e) {
 	
                 e.preventDefault();
-                document.location.href=document.location.href=`http://192.168.1.148:3200/addPerson.html?userData=${userJSON}`; //`http://localhost:3100/addPerson.html?userData=${userJSON}`;
+                document.location.href=document.location.href=`https://personapp-zd4n.onrender.com/addPerson.html?userData=${userJSON}`; //`http://localhost:3100/addPerson.html?userData=${userJSON}`;
 //                const formData = new FormData();
 //                formData.append("name", nameField.value);
 //                formData.append("userId", userField.value);
@@ -1226,7 +1233,7 @@ function dblClick(){
                     //const user = JSON.parse(decodeURIComponent(userJSON));
                     //personJSON = encodeURIComponent(JSON.stringify(user));
                     
-                    document.location.href=`http://192.168.1.148:3200/viewPerson.html?userData=${userJSON}&personData=${personJSON}`;
+                    document.location.href=`hhttps://personapp-zd4n.onrender.com/viewPerson.html?userData=${userJSON}&personData=${personJSON}`;
                     };
 
 $(function() {
@@ -1234,7 +1241,7 @@ $(function() {
 		function(){ 
                     //document.location.href='http://localhost:3000/';
                     //alert('#btnNew');
-                    document.location.href=`http://192.168.1.148:3200/index.html?userData=${userJSON}`;
+                    document.location.href=`https://personapp-zd4n.onrender.com/index.html?userData=${userJSON}`;
                     });
         });            
 
@@ -1244,7 +1251,7 @@ $(function() {
 		function(){ 
                     //document.location.href='http://localhost:3000/';
                     //alert('#btnNew');
-                    document.location.href=`http://192.168.1.148:3200/addPerson.html?userData=${userJSON}`;
+                    document.location.href=`https://personapp-zd4n.onrender.com/addPerson.html?userData=${userJSON}`;
                     });
         });            
 $(function() {
@@ -1350,7 +1357,7 @@ $(function() {
                     //const user = JSON.parse(decodeURIComponent(userJSON));
                     //personJSON = encodeURIComponent(JSON.stringify(user));
                     
-                    document.location.href=`http://192.168.1.148:3200/viewPerson.html?userData=${userJSON}&personData=${personJSON}`;
+                    document.location.href=`https://personapp-zd4n.onrender.com/viewPerson.html?userData=${userJSON}&personData=${personJSON}`;
                     
                 });
         }); 
@@ -1376,6 +1383,6 @@ $(function() {
         $('#b_primary').on('click', 
 		function(){ 
            // alert('button clicked 3100');
-                    document.location.href='http://192.168.1.148:3100/createNewAccount.html';
+                    document.location.href='https://userapp-abbe.onrender.com/createNewAccount.html';
                     });
         });   
