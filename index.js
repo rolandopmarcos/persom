@@ -8,7 +8,7 @@ const fs = require('fs').promises;
 const url = require('url');
 
 
-const BACKEND_URL_USER = "http://192.168.1.148/:3100";
+const BACKEND_URL_USER = "https://userapp-abbe.onrender.com";
 
 const app = express();
 //const PORT = 3002;
@@ -29,7 +29,9 @@ app.use(express.static(
   
 console.log('__dirname ' + __dirname);
 
-const filePath = "loginpageusetheapp.git/backend/filerecs/user/userfile.json";
+//const filePath = "loginpageusetheapp.git/backend/filerecs/user/userfile.json";
+const filePath = path.join(__dirname, 'backend', 'filerecs','user','userfile.json');
+
 
 console.log('filePath ' + filePath);
 
@@ -173,7 +175,8 @@ console.log("login " + login);
 
 //console.log('app.listen');
 app.listen(PORT, () => {
-  console.log(`Live on http://192.168.1.148/:${PORT}`);
+  console.log(`Live on ${BACKEND_URL_USER}`));
+
   //console.log(`Home http://localhost:${PORT}`);
   //console.log(`UseTheApp http://localhost:${PORT}/UseTheApp/frontend/`);
   //console.log(`Live on http://localhost:${PORT}/PostItApp/frontend/`);
