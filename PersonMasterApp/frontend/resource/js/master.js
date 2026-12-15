@@ -1,7 +1,8 @@
     	   //replace eoth your render backend url 
            //const BACKEND_URL = "http://localhost:3000/";
             //const BACKEND_URL = "";
-          const  BACKEND_URL = "https://persom-bmtg.onrender.com";
+//          const  BACKEND_URL = "https://persom-bmtg.onrender.com";
+          const  BACKEND_URL = "https://personapp-zd4n.onrender.com";
 			//const user = document.getElementById("user").value;
             //replace the color values with any you like
             /*
@@ -51,7 +52,7 @@
             //userIdPicField.src = 'http://localhost:3100/uploads/' + user.idPic.filename;
 //            userIdPicField.src =`http://192.168.1.148:3100/${user.idPic.path}`;
 
-            userIdPicField.src =`https://userapp-abbe.onrender.com/${user.idPic.path}`;
+            userIdPicField.src =`https://usetheapp.onrender.com/${user.idPic.path}`;
             //localhost:3300/uploads/1790737395270-catpic.jpg  ../uploads/1790737395270-catpic.jpg
           // alert('user.idPic.path '+ location.pathname + ' ' + user.idPic.path + ' ' + userIdPicField.src);
             
@@ -183,7 +184,7 @@
 
 //                window.open(`http://localhost:3000/index.html?userData=${userJSON}`,`_self`);
 //                window.open(`http://192.168.1.148:3002/index.html?userData=${userJSON}`,`_self`);
-                window.open(`https://github.com/rolandopmarcos/personLogin/index.html?userData=${userJSON}`,`_self`);
+                window.open(`https://personlogin.onrender.com/index.html?userData=${userJSON}`,`_self`);
 
                //https://personapp-zd4n.onrender.com
 
@@ -1050,7 +1051,7 @@
             async function addPerson(e) {
 	
                 e.preventDefault();
-                document.location.href=document.location.href=`https://personapp-zd4n.onrender.com/addPerson.html?userData=${userJSON}`; //`http://localhost:3100/addPerson.html?userData=${userJSON}`;
+                document.location.href=`https://personapp-zd4n.onrender.com/addPerson.html?userData=${userJSON}`; //`http://localhost:3100/addPerson.html?userData=${userJSON}`;
 //                const formData = new FormData();
 //                formData.append("name", nameField.value);
 //                formData.append("userId", userField.value);
@@ -1233,7 +1234,7 @@ function dblClick(){
                     //const user = JSON.parse(decodeURIComponent(userJSON));
                     //personJSON = encodeURIComponent(JSON.stringify(user));
                     
-                    document.location.href=`hhttps://personapp-zd4n.onrender.com/viewPerson.html?userData=${userJSON}&personData=${personJSON}`;
+                    document.location.href=`https://personapp-zd4n.onrender.com/viewPerson.html?userData=${userJSON}&personData=${personJSON}`;
                     };
 
 $(function() {

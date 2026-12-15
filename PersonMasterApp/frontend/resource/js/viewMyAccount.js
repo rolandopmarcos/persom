@@ -1,7 +1,10 @@
             
     	   //replace eoth your render backend url 
            //const BACKEND_URL = "http://localhost:3000/";
-            const BACKEND_URL = "";
+            //const BACKEND_URL = "";
+            const  BACKEND_URL = "https://personapp-zd4n.onrender.com";
+
+            
 //          const BACKEND_URL = "https://your-backend-name.onrender.com";
 			//const user = document.getElementById("user").value;
             //user detail
@@ -147,7 +150,7 @@
             async function backToMainPage(e) {
                 e.preventDefault();
 //                window.open(`http://localhost:3300/index.html?userData=${userJSON}`,`_self`);http://localhost:3100/index.html
-                window.open(` https://personapp-zd4n.onrender.com/index.html`,`_self`);
+                window.open(`https://personapp-zd4n.onrender.com/index.html`,`_self`);
                 
             }
 
