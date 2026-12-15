@@ -51,7 +51,7 @@
             //userIdPicField.src = 'http://localhost:3100/uploads/' + user.idPic.filename;
 //            userIdPicField.src =`http://192.168.1.148:3100/${user.idPic.path}`;
 
-            userIdPicField.src =` https://userapp-abbe.onrender.com/${user.idPic.path}`;
+            userIdPicField.src =`https://userapp-abbe.onrender.com/${user.idPic.path}`;
             //localhost:3300/uploads/1790737395270-catpic.jpg  ../uploads/1790737395270-catpic.jpg
           // alert('user.idPic.path '+ location.pathname + ' ' + user.idPic.path + ' ' + userIdPicField.src);
             
@@ -183,7 +183,7 @@
 
 //                window.open(`http://localhost:3000/index.html?userData=${userJSON}`,`_self`);
 //                window.open(`http://192.168.1.148:3002/index.html?userData=${userJSON}`,`_self`);
-                window.open(`https://github.com/rolandopmarcos/persom/index.html?userData=${userJSON}`,`_self`);
+                window.open(`https://github.com/rolandopmarcos/personLogin/index.html?userData=${userJSON}`,`_self`);
 
                //https://personapp-zd4n.onrender.com
 
@@ -683,7 +683,7 @@
                                     dateCreated: person.dateCreated,
                                     currentAppUser: `${appUser}`,                                    
                                     texts: person.texts,
-                                    idPic: `https://userapp-abbe.onrender.com/${userPic.path}`  //person?.files?.fileImg?.path// 
+                                    idPic: `https://usetheapp.onrender.com/${userPic.path}`  //person?.files?.fileImg?.path// 
                                 };
                             const personJSON = encodeURIComponent(JSON.stringify(personData));
                             //const user = JSON.parse(decodeURIComponent(userJSON));
@@ -1383,6 +1383,6 @@ $(function() {
         $('#b_primary').on('click', 
 		function(){ 
            // alert('button clicked 3100');
-                    document.location.href='https://userapp-abbe.onrender.com/createNewAccount.html';
+                    document.location.href='https://usetheapp.onrender.com/createNewAccount.html';
                     });
         });   

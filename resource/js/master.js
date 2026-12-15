@@ -21,6 +21,8 @@
                 const host = window.location.host;
                 // Protocol → "http:" or "https:"
                 const protocol = window.location.protocol;
+
+                const port_person = 3002
          
          //   alert("values ", appField.value, loginField.value, passwordField.value);
             
@@ -98,7 +100,7 @@
                             else if (resultData.userData.userApp === 'PersonApp')
                             {
 //                                window.location.href=`http://192.168.1.148:3200/index.html?userData=${userJSON}&src_port=${port}`; //ThePageBook
-                                window.location.href=`https://personapp-zd4n.onrender.com/index.html?userData=${userJSON}&src_port=${port}`; //ThePageBook
+                                window.location.href=`https://personapp-zd4n.onrender.com/index.html?userData=${userJSON}&src_port=${port_person}`; //ThePageBook
 
                                 ///alert(window.location.href);
                             }
@@ -109,7 +111,7 @@
                     
                         }
                          else {
-                            document.location.href=`https://userapp-abbe.onrender.com/frontend/viewMyAccount.html?userData=${userJSON}&src_port=${port}`; //`frontend/viewMyAccount.html?userData=${userJSON}`; 
+                            document.location.href=`https://usetheapp.onrender.com/frontend/viewMyAccount.html?userData=${userJSON}&src_port=${port_person}`; //`frontend/viewMyAccount.html?userData=${userJSON}`; 
 
 //                            document.location.href=`http://192.168.1.148:3100/frontend/viewMyAccount.html?userData=${userJSON}&src_port=${port}`; //`frontend/viewMyAccount.html?userData=${userJSON}`; 
                             //   return;
@@ -153,7 +155,7 @@ $(function() {
 		function(){ 
            // alert('button clicked 3100 ' + src_port + '  ' + port);
 //                    document.location.href=`http://192.168.1.148:3100/createNewAccount.html?src_port=${port}`;
-                    document.location.href=`https://userapp-abbe.onrender.com/createNewAccount.html?src_port=${port}`;
+                    document.location.href=`https://usetheapp.onrender.com/createNewAccount.html?src_port=${port_person}`;
 
                 });
         });
