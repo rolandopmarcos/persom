@@ -175,7 +175,7 @@ console.log("login " + login);
 
 //console.log('app.listen');
 app.listen(PORT, () => {
-  console.log(`Live on ${BACKEND_URL_USER}`));
+  console.log(`Live on ${BACKEND_URL_USER}`);
 
   //console.log(`Home http://localhost:${PORT}`);
   //console.log(`UseTheApp http://localhost:${PORT}/UseTheApp/frontend/`);
