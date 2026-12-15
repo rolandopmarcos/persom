@@ -9,6 +9,8 @@ const url = require('url');
 
 
 const BACKEND_URL_USER = "https://use-theapp.onrender.com"; //"https://userapp-abbe.onrender.com";
+const BACKEND_URL = "https://use-theapp.onrender.com"; //"https://userapp-abbe.onrender.com";
+
 
 const app = express();
 //const PORT = 3002;
@@ -175,7 +177,7 @@ console.log("login " + login);
 
 //console.log('app.listen');
 app.listen(PORT, () => {
-  console.log(`Live on ${BACKEND_URL_USER}`);
+  console.log(`Live on ${BACKEND_URL_USER} - Person`);
 
   //console.log(`Home http://localhost:${PORT}`);
   //console.log(`UseTheApp http://localhost:${PORT}/UseTheApp/frontend/`);
