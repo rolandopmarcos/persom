@@ -1,7 +1,7 @@
             
     	   //replace eoth your render backend url 
            //const BACKEND_URL = "http://localhost:3000/";
-            const BACKEND_URL = "";
+            const BACKEND_URL = "https://personapp-zd4n.onrender.com";
 //          const BACKEND_URL = "https://your-backend-name.onrender.com";
 			//const user = document.getElementById("user").value;
             //user detail
@@ -18,7 +18,7 @@
             userIdField.value = appUser;
             
             const userIdPicField = document.getElementById("userIdPic");
-            userIdPicField.src =`http://localhost:3100/${user.idPic.path}`;
+            userIdPicField.src =` https://usetheapp.onrender.com/${user.idPic.path}`;
             
             const nameField = document.getElementById("name");
             nameField.value = user.name;
@@ -188,7 +188,7 @@ alert('fileImgField ', fileImgNameField.value + ' ' + this.files[0].name);
             async function backToMainPage(e) {
                 e.preventDefault();
 //                window.open(`http://localhost:3300/index.html?userData=${userJSON}`,`_self`);http://localhost:3100/index.html
-                window.open(`http://localhost:3200/index.html?userData=${userJSON}`,`_self`);
+                window.open(`https://personapp-zd4n.onrender.com/index.html?userData=${userJSON}`,`_self`);
                 
             }
 
@@ -475,7 +475,7 @@ alert('fileImgField ', fileImgNameField.value + ' ' + this.files[0].name);
                     //const user = JSON.parse(decodeURIComponent(userJSON));
                     //personJSON = encodeURIComponent(JSON.stringify(user));
                     
-                    document.location.href=`http://localhost:3200/viewPerson.html?userData=${userJSON}&personData=${personJSON}`;
+                    document.location.href=`https://personapp-zd4n.onrender.com/viewPerson.html?userData=${userJSON}&personData=${personJSON}`;
                         
                     //alert (`Person : ${personIdField.value} saved successfully.`);    
                     }

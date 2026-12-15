@@ -1,8 +1,8 @@
             
     	   //replace eoth your render backend url 
            //const BACKEND_URL = "http://localhost:3000/";
-//            const BACKEND_URL = "";
-          const BACKEND_URL = "https://persom-bmtg.onrender.com";
+          //            const BACKEND_URL = "";
+          const BACKEND_URL = "https://personapp-zd4n.onrender.com "; //"https://persom-bmtg.onrender.com";
 			//const user = document.getElementById("user").value;
             //user detail
             const urlParams = new URLSearchParams(window.location.search);
@@ -21,8 +21,8 @@
             userIdField.value = appUser;
             
             const userIdPicField = document.getElementById("userIdPic");
-            userIdPicField.src =`https://userapp-abbe.onrender.com/${user.idPic.path}`;
-            
+            userIdPicField.src =`https://usetheapp.onrender.com/${user.idPic.path}`;
+            //  https://userapp-abbe.onrender.com
             const nameField = document.getElementById("name");
             nameField.value = user.name;
             
