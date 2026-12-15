@@ -278,7 +278,7 @@
                 e.preventDefault();
                 const idElArray = document.querySelectorAll('.list-item');
                 const itemCurrentCount = idElArray.length;
-                alert(' itemCurrentCount ' + itemCurrentCount);
+               // alert(' itemCurrentCount ' + itemCurrentCount);
                 const container = document.getElementById('outputPersonMemberIDs');
                 const newField = document.createElement('div');
                 newField.className = "list-item";
