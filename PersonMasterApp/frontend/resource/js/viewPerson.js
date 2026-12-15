@@ -2,7 +2,7 @@
     	   //replace eoth your render backend url 
            //const BACKEND_URL = "http://localhost:3000/";
           //            const BACKEND_URL = "";
-          const BACKEND_URL = "https://personapp-zd4n.onrender.com "; //"https://persom-bmtg.onrender.com";
+          const BACKEND_URL = "https://personapp-zd4n.onrender.com"; //"https://persom-bmtg.onrender.com";
 			//const user = document.getElementById("user").value;
             //user detail
             const urlParams = new URLSearchParams(window.location.search);
